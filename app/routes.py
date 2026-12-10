@@ -75,5 +75,5 @@ def strategy():
 @app.route('/download')
 def download():
 	return send_file('DownloadFiles/LoanStrategy.csv',
-		mimetype='text/csv', attachment_filename='LoanStrategy.csv',
+		mimetype='text/csv', download_name='LoanStrategy.csv',
 		as_attachment=True)
